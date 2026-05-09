@@ -1,0 +1,9 @@
+{
+    "slot_time_ms": 100,
+    "payload_size_bytes": 50,
+    "num_packets": 1000,
+    "tx_power_level": null,
+    "experiment_name": "test_pdr_router_to_coordinator",
+    "output_csv": "logs/sender_log.csv",
+    "receiver_csv": "logs/receiver_log.csv"
+}
